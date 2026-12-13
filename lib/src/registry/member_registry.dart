@@ -102,8 +102,8 @@ final class MemberRegistry {
     _properties.add(
       _PropertyEntry(
         name: name,
-        matches: (Object o) => o is T,
-        invoke: (Object o, RuneContext c) => accessor(o as T, c),
+        matches: (o) => o is T,
+        invoke: (o, c) => accessor(o as T, c),
       ),
     );
   }
@@ -119,9 +119,8 @@ final class MemberRegistry {
     _methods.add(
       _MethodEntry(
         name: name,
-        matches: (Object o) => o is T,
-        invoke: (Object o, List<Object?> args, RuneContext c) =>
-            invoker(o as T, args, c),
+        matches: (o) => o is T,
+        invoke: (o, args, c) => invoker(o as T, args, c),
       ),
     );
   }

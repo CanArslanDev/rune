@@ -1181,6 +1181,8 @@ void main() {
 
     testWidgets('stop() halts a running controller', (tester) async {
       final ctrl = makeController();
+      // forward() is not @awaitNotRequired on the Flutter 3.24 floor.
+      // ignore: unnecessary_unawaited
       unawaited(ctrl.forward());
       addTearDown(ctrl.dispose);
       final node = parseMethod('ctrl.stop()');

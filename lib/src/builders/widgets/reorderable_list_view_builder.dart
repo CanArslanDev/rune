@@ -35,6 +35,9 @@ final class ReorderableListViewBuilder implements RuneWidgetBuilder {
       'ReorderableListView',
     );
     return ReorderableListView(
+      // `onReorderItem` replaces this from Flutter 3.41; the supported
+      // floor (Flutter 3.24) does not have it yet.
+      // ignore: deprecated_member_use
       onReorder: onReorder,
       padding: args.get<EdgeInsets>('padding'),
       scrollDirection: args.getOr<Axis>('scrollDirection', Axis.vertical),

@@ -139,7 +139,7 @@ class _RuneViewState extends State<RuneView> {
         );
       }
       return result;
-    } catch (error, stack) {
+    } on Object catch (error, stack) {
       _lastError = error;
       widget.onError?.call(error, stack);
       return widget.fallback ?? _DefaultErrorView(error: error);

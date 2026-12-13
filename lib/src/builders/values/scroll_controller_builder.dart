@@ -12,7 +12,7 @@ import 'package:rune/src/core/rune_context.dart';
 ///   persist their offset via [PageStorage]. Defaults to `true`.
 /// - `debugLabel` (`String`): optional diagnostic label.
 ///
-/// ```
+/// ```dart
 /// StatefulBuilder(
 ///   initial: {'ctrl': ScrollController()},
 ///   dispose: (state) => state.ctrl.dispose(),

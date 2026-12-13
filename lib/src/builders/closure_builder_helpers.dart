@@ -433,6 +433,7 @@ ValueChanged<DraggableDetails>? toDragEndCallback(
 /// [paramName] customizes the diagnostic text so `onSort` and
 /// `expansionCallback` produce distinct error messages when arity or
 /// runtime type is wrong.
+// Mirrors ExpansionPanelList.expansionCallback; older analyzers flag it.
 // ignore: avoid_positional_boolean_parameters
 void Function(int, bool)? toIntBoolCallback(
   Object? source,

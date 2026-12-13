@@ -54,7 +54,7 @@ final class RuneEventDispatcher {
     if (catchAll != null) {
       try {
         catchAll(name, argsList);
-      } catch (error, stack) {
+      } on Object catch (error, stack) {
         debugPrint(
           '[rune] Catch-all handler error on "$name": $error\n$stack',
         );
@@ -69,7 +69,7 @@ final class RuneEventDispatcher {
     }
     try {
       Function.apply(handler, argsList);
-    } catch (error, stack) {
+    } on Object catch (error, stack) {
       debugPrint(
         '[rune] Error dispatching event "$name": $error\n$stack',
       );

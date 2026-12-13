@@ -38,10 +38,10 @@ final class PageRouteBuilderBuilder implements RuneValueBuilder {
     final RouteTransitionsBuilder transitionsBuilder;
     if (transitionsBuilderSource == null) {
       transitionsBuilder = (
-        BuildContext context,
-        Animation<double> animation,
-        Animation<double> secondaryAnimation,
-        Widget child,
+        context,
+        animation,
+        secondaryAnimation,
+        child,
       ) =>
           child;
     } else {

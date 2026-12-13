@@ -51,13 +51,9 @@ _Pipeline _buildPipeline({
   String source = '',
 }) {
   final wr = WidgetRegistry();
-  for (final w in widgets) {
-    wr.registerBuilder(w);
-  }
+  widgets.forEach(wr.registerBuilder);
   final vr = ValueRegistry();
-  for (final v in values) {
-    vr.registerBuilder(v);
-  }
+  values.forEach(vr.registerBuilder);
   final ctx = testContext(
     widgets: wr,
     values: vr,

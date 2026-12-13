@@ -27,6 +27,6 @@
 /// `Router.goNamed`, `Router.pushNamed`. The plain `const
 /// RouterBridge()` form skips the imperative registrations and keeps
 /// navigation host-driven.
-library rune_router;
+library;
 
 export 'src/router_bridge.dart' show RouterBridge;

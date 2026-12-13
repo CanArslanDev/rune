@@ -60,9 +60,11 @@ final class RadioBuilder implements RuneWidgetBuilder {
     // below acknowledge the deprecation without altering the contract.
     return Radio<Object?>(
       value: value,
+      // Deprecated from Flutter 3.41, kept on purpose (see above).
       // ignore: deprecated_member_use
       groupValue: groupValue,
       toggleable: toggleable,
+      // Deprecated from Flutter 3.41, kept on purpose (see above).
       // ignore: deprecated_member_use
       onChanged: valueEventCallback<Object?>(
         args.named['onChanged'],

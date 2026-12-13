@@ -9,7 +9,7 @@ import 'package:rune/src/core/rune_context.dart';
 /// - `text` (`String`): seed text for the controller. Defaults to `null`,
 ///   matching Dart's default-ctor behaviour (controller starts empty).
 ///
-/// ```
+/// ```dart
 /// StatefulBuilder(
 ///   initial: {'ctrl': TextEditingController(text: 'hello')},
 ///   dispose: (state) => state.ctrl.dispose(),

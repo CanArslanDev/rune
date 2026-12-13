@@ -24,7 +24,7 @@ import 'package:rune_router/src/widgets/go_router_app_builder.dart';
 /// `Router.goNamed`, and `Router.pushNamed`. Rune source can then drive
 /// navigation directly:
 ///
-/// ```
+/// ```dart
 /// ElevatedButton(
 ///   onPressed: () => Router.go('/settings'),
 ///   child: Text('Settings'),

@@ -29,6 +29,7 @@ class _FakeFetcher implements RuneSourceFetcher {
     }
     final next = queue.removeAt(0);
     if (next.error != null) {
+      // Rethrows whatever the test queued, which need not be an Error.
       // ignore: only_throw_errors
       throw next.error!;
     }

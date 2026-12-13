@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_http/src/rune_source_cache.dart';
@@ -118,7 +120,7 @@ class RuneHttpViewState extends State<RuneHttpView> {
   void initState() {
     super.initState();
     _primeFromCache();
-    _refreshIfNeeded();
+    unawaited(_refreshIfNeeded());
   }
 
   @override
@@ -128,7 +130,7 @@ class RuneHttpViewState extends State<RuneHttpView> {
       _currentSource = null;
       _lastFetchError = null;
       _primeFromCache();
-      _refreshIfNeeded();
+      unawaited(_refreshIfNeeded());
     }
   }
 

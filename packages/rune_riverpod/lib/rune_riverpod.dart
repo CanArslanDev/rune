@@ -20,7 +20,7 @@
 /// `rune_provider` / `rune_bloc` applies: implement
 /// `RuneReactiveValue` so source dot-access reaches individual
 /// fields.
-library rune_riverpod;
+library;
 
 export 'src/riverpod_bridge.dart' show RiverpodBridge;
 export 'src/rune_reactive_value.dart' show RuneReactiveValue;

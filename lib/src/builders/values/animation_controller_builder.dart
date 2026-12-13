@@ -24,7 +24,7 @@ import 'package:rune/src/core/rune_context.dart';
 /// - `value` (`num`): initial value.
 /// - `debugLabel` (`String`): diagnostics label.
 ///
-/// ```
+/// ```dart
 /// StatefulBuilder(
 ///   initial: {
 ///     'ctrl': AnimationController(duration: Duration(seconds: 2)),

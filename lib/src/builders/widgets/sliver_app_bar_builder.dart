@@ -6,7 +6,7 @@ import 'package:rune/src/core/rune_context.dart';
 /// Builds [SliverAppBar] — a Material app bar that collapses as the
 /// enclosing [CustomScrollView] scrolls.
 ///
-/// Optional named args: `title`, `leading`, `actions` (List<Widget>),
+/// Optional named args: `title`, `leading`, `actions` (`List<Widget>`),
 /// `floating`, `pinned`, `snap`, `expandedHeight`, `backgroundColor`,
 /// `elevation`, `centerTitle`, `flexibleSpace`. Non-Widget entries in
 /// `actions` are filtered out.

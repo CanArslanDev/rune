@@ -20,6 +20,6 @@
 /// final config = RuneConfig.defaults()
 ///     .withBridges(const [CupertinoBridge()]);
 /// ```
-library rune_cupertino;
+library;
 
 export 'src/cupertino_bridge.dart' show CupertinoBridge;

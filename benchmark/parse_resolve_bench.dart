@@ -9,7 +9,8 @@
 // tree). For end-to-end widget render timing, use flutter's
 // devtools profiler on a RuneView.
 
-// ignore_for_file: implementation_imports, avoid_print
+// The benchmark reports its timings on stdout.
+// ignore_for_file: avoid_print
 
 import 'package:rune/rune.dart';
 import 'package:rune/src/parser/ast_cache.dart';

@@ -10,6 +10,8 @@ analyzer:
     missing_return: error
     todo: ignore
     invalid_dependency: ignore
+  exclude:
+    - build/**
 
 linter:
   rules:

@@ -22,7 +22,7 @@
 ///   );
 /// });
 /// ```
-library rune_test;
+library;
 
 export 'src/helpers.dart'
     show

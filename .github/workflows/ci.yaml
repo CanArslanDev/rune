@@ -16,13 +16,20 @@ jobs:
           - flutter-version: "3.24.0"
             flutter-channel: stable
             label: floor
+            analyze-flags: ""
+          # Flutter 3.47 deprecated package:flutter/material.dart and
+          # cupertino.dart in favour of material_ui / cupertino_ui, which
+          # need Flutter 3.47+. Moving would drop the 3.24 floor, so on the
+          # latest stable infos (deprecations) are reported but not fatal;
+          # warnings and errors still fail. The floor column stays strict.
           - flutter-version: ""
             flutter-channel: stable
             label: stable
+            analyze-flags: "--no-fatal-infos"
     name: test (${{ matrix.label }})
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
@@ -38,14 +45,14 @@ jobs:
         run: flutter pub get
 
       - name: Analyze root package
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test root package (with coverage)
         run: flutter test --coverage
 
       - name: Upload coverage to Codecov
         if: matrix.label == 'floor'
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@v7
         with:
           files: coverage/lcov.info
           flags: root
@@ -59,7 +66,7 @@ jobs:
 
       - name: Analyze rune_responsive_sizer
         working-directory: packages/rune_responsive_sizer
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_responsive_sizer
         working-directory: packages/rune_responsive_sizer
@@ -71,7 +78,7 @@ jobs:
 
       - name: Analyze rune_cupertino
         working-directory: packages/rune_cupertino
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_cupertino
         working-directory: packages/rune_cupertino
@@ -83,7 +90,7 @@ jobs:
 
       - name: Analyze rune_provider
         working-directory: packages/rune_provider
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_provider
         working-directory: packages/rune_provider
@@ -95,7 +102,7 @@ jobs:
 
       - name: Analyze rune_router
         working-directory: packages/rune_router
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_router
         working-directory: packages/rune_router
@@ -107,7 +114,7 @@ jobs:
 
       - name: Analyze rune_http
         working-directory: packages/rune_http
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_http
         working-directory: packages/rune_http
@@ -119,7 +126,7 @@ jobs:
 
       - name: Analyze rune_bloc
         working-directory: packages/rune_bloc
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_bloc
         working-directory: packages/rune_bloc
@@ -131,7 +138,7 @@ jobs:
 
       - name: Analyze rune_riverpod
         working-directory: packages/rune_riverpod
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_riverpod
         working-directory: packages/rune_riverpod
@@ -143,7 +150,7 @@ jobs:
 
       - name: Analyze rune_lint
         working-directory: packages/rune_lint
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_lint
         working-directory: packages/rune_lint
@@ -155,7 +162,7 @@ jobs:
 
       - name: Analyze rune_test
         working-directory: packages/rune_test
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_test
         working-directory: packages/rune_test
@@ -175,7 +182,7 @@ jobs:
       - name: Analyze rune_devtools_extension
         if: matrix.label == 'stable'
         working-directory: packages/rune_devtools_extension
-        run: flutter analyze
+        run: flutter analyze ${{ matrix.analyze-flags }}
 
       - name: Test rune_devtools_extension
         if: matrix.label == 'stable'

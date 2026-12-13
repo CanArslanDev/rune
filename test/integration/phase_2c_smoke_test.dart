@@ -105,7 +105,7 @@ void main() {
       // Suppress the "asset not found" error that fires during image loading;
       // the test only verifies structural widget properties, not pixel content.
       final originalOnError = FlutterError.onError;
-      FlutterError.onError = (FlutterErrorDetails details) {
+      FlutterError.onError = (details) {
         if (details.exception.toString().contains('Unable to load asset')) {
           return; // swallow expected missing-asset error
         }

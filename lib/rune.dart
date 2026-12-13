@@ -2,7 +2,7 @@
 ///
 /// Public API surface is re-exported from this library. Consumers should
 /// `import 'package:rune/rune.dart';` and never reach into `src/`.
-library rune;
+library;
 
 export 'src/binding/rune_data_context.dart' show RuneDataContext;
 export 'src/binding/rune_event_dispatcher.dart' show RuneEventDispatcher;

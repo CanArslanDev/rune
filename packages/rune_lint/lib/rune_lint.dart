@@ -27,7 +27,7 @@
 /// ```dart
 /// expectValidRuneSource(homeSource, RuneConfig.defaults());
 /// ```
-library rune_lint;
+library;
 
 export 'src/rune_lint_issue.dart'
     show RuneLintIssue, RuneLintIssueKind;

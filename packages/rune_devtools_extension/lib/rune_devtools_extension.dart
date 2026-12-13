@@ -13,4 +13,4 @@
 /// that `rune` registers lazily in `lib/src/binding/rune_inspector.dart`.
 ///
 /// See the package README for build and consumption instructions.
-library rune_devtools_extension;
+library;

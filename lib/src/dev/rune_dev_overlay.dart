@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
@@ -52,13 +54,15 @@ final class RuneDevOverlay extends StatelessWidget {
   void _openInspector(BuildContext context) {
     final source = sourceProvider?.call() ?? '<source unavailable>';
     final widgetCount = _countDescendants(context);
-    showModalBottomSheet<void>(
-      context: context,
-      showDragHandle: true,
-      isScrollControlled: true,
-      builder: (sheetCtx) => _InspectorSheet(
-        source: source,
-        widgetCount: widgetCount,
+    unawaited(
+      showModalBottomSheet<void>(
+        context: context,
+        showDragHandle: true,
+        isScrollControlled: true,
+        builder: (sheetCtx) => _InspectorSheet(
+          source: source,
+          widgetCount: widgetCount,
+        ),
       ),
     );
   }

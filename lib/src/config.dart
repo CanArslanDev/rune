@@ -97,6 +97,8 @@ final class RuneConfig {
     for (final bridge in bridges) {
       bridge.registerInto(this);
     }
-    return this; // ignore: avoid_returning_this
+    // Returns itself so configuration calls can be chained.
+    // ignore: avoid_returning_this
+    return this;
   }
 }

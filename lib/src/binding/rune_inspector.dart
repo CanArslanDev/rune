@@ -190,7 +190,7 @@ final class RuneInspector {
     _extensionRegistered = true;
     developer.registerExtension(
       'ext.rune.inspect',
-      (String method, Map<String, String> parameters) async {
+      (method, parameters) async {
         final payload = collectInspectionPayload();
         return developer.ServiceExtensionResponse.result(jsonEncode(payload));
       },

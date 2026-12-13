@@ -19,11 +19,14 @@ void main() {
         const ResolvedArguments(named: {'begin': 0.0, 'end': 10.0}),
         testContext(),
       );
-      // ignore: avoid_dynamic_calls, cast_nullable_to_non_nullable
+      // transform() returns Object?; this tween yields a num.
+      // ignore: cast_nullable_to_non_nullable
       expect((t.transform(0) as num).toDouble(), 0.0);
-      // ignore: avoid_dynamic_calls, cast_nullable_to_non_nullable
+      // transform() returns Object?; this tween yields a num.
+      // ignore: cast_nullable_to_non_nullable
       expect((t.transform(0.5) as num).toDouble(), 5.0);
-      // ignore: avoid_dynamic_calls, cast_nullable_to_non_nullable
+      // transform() returns Object?; this tween yields a num.
+      // ignore: cast_nullable_to_non_nullable
       expect((t.transform(1) as num).toDouble(), 10.0);
     });
 
@@ -50,6 +53,7 @@ void main() {
         ),
         testContext(),
       );
+      // transform() returns Object?; this tween yields an Offset.
       // ignore: cast_nullable_to_non_nullable
       final mid = t.transform(0.5) as Offset;
       expect(mid.dx, 5.0);

@@ -18,7 +18,7 @@
 ///   resolver.
 /// - `BlocListener`: fires side-effects on state change without
 ///   rebuilding; the `listener` closure receives the same Map.
-library rune_bloc;
+library;
 
 export 'src/bloc_bridge.dart' show BlocBridge;
 export 'src/rune_reactive_state.dart' show RuneReactiveState;

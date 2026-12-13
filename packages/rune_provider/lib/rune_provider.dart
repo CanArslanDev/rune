@@ -19,7 +19,7 @@
 /// `ChangeNotifier` under the hood, which keeps source untyped while
 /// staying compatible with the typed `Provider<T>` / `Consumer<T>`
 /// APIs underneath.
-library rune_provider;
+library;
 
 export 'src/provider_bridge.dart' show ProviderBridge;
 export 'src/rune_reactive_notifier.dart' show RuneReactiveNotifier;

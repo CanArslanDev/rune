@@ -35,7 +35,7 @@ sealed class RuneException implements Exception {
   ///
   /// Shape, when a location is present:
   ///
-  /// ```
+  /// ```text
   ///
   ///   at line <L>, column <C>:
   ///     <excerpt line>
@@ -120,11 +120,10 @@ final class UnregisteredBuilderException extends RuneException {
   const UnregisteredBuilderException(
     String source,
     this.typeName, {
-    SourceSpan? location,
+    super.location,
   }) : super(
           source,
           'No builder registered for type "$typeName"',
-          location: location,
         );
 
   /// Internal constructor used by `withSuggestion` so the
@@ -132,11 +131,11 @@ final class UnregisteredBuilderException extends RuneException {
   /// suggestion trailer. Not exposed publicly — callers go through
   /// either the default const constructor (no trailer) or the factory.
   const UnregisteredBuilderException._(
-    String source,
+    super.source,
     this.typeName,
-    String message, {
-    SourceSpan? location,
-  }) : super(source, message, location: location);
+    super.message, {
+    super.location,
+  });
 
   /// Builds an [UnregisteredBuilderException] for [typeName] with a
   /// Levenshtein-based "did you mean ...?" trailer when a near-miss
