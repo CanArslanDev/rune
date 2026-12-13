@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
 import 'package:rune/rune.dart';
+// RuneClosure is internal to rune; the sibling packages share it on purpose.
 // ignore: implementation_imports
 import 'package:rune/src/resolver/rune_closure.dart' show RuneClosure;
 

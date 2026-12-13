@@ -8,7 +8,7 @@ import 'package:rune/src/core/rune_context.dart';
 ///
 /// Typical use is pairing with `Navigator.push`:
 ///
-/// ```
+/// ```dart
 /// Navigator.push(
 ///   MaterialPageRoute(builder: (ctx) => DetailPage()),
 /// )

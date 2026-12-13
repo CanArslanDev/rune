@@ -134,7 +134,7 @@ final class SourceSpan {
   ///
   /// Example:
   ///
-  /// ```
+  /// ```text
   /// Text(123)
   /// ^^^^
   /// ```
@@ -159,7 +159,7 @@ final class SourceSpan {
   ///
   /// The format is:
   ///
-  /// ```
+  /// ```text
   /// <above line N-1>
   /// <above line N>
   /// <excerpt line>

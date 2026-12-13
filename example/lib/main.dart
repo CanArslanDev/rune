@@ -152,7 +152,7 @@ class _RuneExampleAppState extends State<RuneExampleApp> {
                 },
                 onEvent: _handleCartEvent,
                 fallback: const Center(child: Text('Cart failed to render')),
-                onError: (Object error, StackTrace _) {
+                onError: (error, _) {
                   debugPrint('Rune (cart) error: $error');
                 },
               ),
@@ -167,7 +167,7 @@ class _RuneExampleAppState extends State<RuneExampleApp> {
                 },
                 onEvent: _handleFormEvent,
                 fallback: const Center(child: Text('Form failed to render')),
-                onError: (Object error, StackTrace _) {
+                onError: (error, _) {
                   debugPrint('Rune (form) error: $error');
                 },
               ),
@@ -178,7 +178,7 @@ class _RuneExampleAppState extends State<RuneExampleApp> {
                 onEvent: _handleReactiveEvent,
                 fallback:
                     const Center(child: Text('Reactive tab failed to render')),
-                onError: (Object error, StackTrace _) {
+                onError: (error, _) {
                   debugPrint('Rune (reactive) error: $error');
                 },
               ),
@@ -189,7 +189,7 @@ class _RuneExampleAppState extends State<RuneExampleApp> {
                 fallback: const Center(
                   child: Text('Responsive tab failed to render'),
                 ),
-                onError: (Object error, StackTrace _) {
+                onError: (error, _) {
                   debugPrint('Rune (responsive) error: $error');
                 },
               ),

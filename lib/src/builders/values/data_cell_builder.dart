@@ -12,7 +12,7 @@ import 'package:rune/src/core/rune_context.dart';
 /// Flutter's constructor takes `child` as its positional argument;
 /// Rune source can spell it either way:
 ///
-/// ```
+/// ```dart
 /// DataCell(Text('alpha'))
 /// DataCell(child: Text('alpha'), onTap: 'cellTapped')
 /// ```

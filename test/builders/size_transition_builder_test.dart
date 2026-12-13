@@ -28,6 +28,8 @@ void main() {
       expect(w.sizeFactor, same(anim));
       expect(w.child, same(child));
       expect(w.axis, Axis.vertical);
+      // Deprecated from Flutter 3.41; the builder still sets it (see there).
+      // ignore: deprecated_member_use
       expect(w.axisAlignment, 0.0);
     });
 
@@ -53,6 +55,8 @@ void main() {
         ),
         testContext(),
       ) as SizeTransition;
+      // Deprecated from Flutter 3.41; the builder still sets it (see there).
+      // ignore: deprecated_member_use
       expect(w.axisAlignment, -1.0);
     });
 

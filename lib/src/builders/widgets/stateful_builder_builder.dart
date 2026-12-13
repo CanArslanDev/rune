@@ -13,7 +13,7 @@ import 'package:rune/src/core/rune_state.dart';
 /// receives that state and returns the widget tree. Mutating the state
 /// via `state.set(key, value)` triggers a rebuild.
 ///
-/// ```
+/// ```dart
 /// StatefulBuilder(
 ///   initial: {'counter': 0},
 ///   builder: (state) => Column(children: [

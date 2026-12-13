@@ -39,6 +39,7 @@ void main() {
       await tester.pumpWidget(_harness(built));
       final radio = tester.widget<Radio<Object?>>(find.byType(Radio<Object?>));
       expect(radio.value, 2);
+      // Reads the deprecated groupValue to check that it is passed on.
       // ignore: deprecated_member_use
       expect(radio.groupValue, 1);
     });

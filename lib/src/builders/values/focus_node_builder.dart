@@ -19,7 +19,7 @@ import 'package:rune/src/core/rune_context.dart';
 /// Key-event callbacks (`onKey`, `onKeyEvent`) are intentionally omitted;
 /// closure-shaped keyboard handlers are deferred to a later release.
 ///
-/// ```
+/// ```dart
 /// StatefulBuilder(
 ///   initial: {'focus': FocusNode()},
 ///   dispose: (state) => state.focus.dispose(),

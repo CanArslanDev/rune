@@ -25,7 +25,7 @@
 /// The cache is a process-wide in-memory map keyed by URL; pass a
 /// custom `RuneSourceCache` if you want persistent or per-view
 /// scoping.
-library rune_http;
+library;
 
 export 'src/rune_http_view.dart' show RuneHttpView;
 export 'src/rune_source_cache.dart'

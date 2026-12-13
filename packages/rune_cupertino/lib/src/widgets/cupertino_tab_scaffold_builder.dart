@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:rune/rune.dart';
+// The closure helpers are internal to rune; the sibling packages share them on purpose.
 // ignore: implementation_imports
 import 'package:rune/src/builders/closure_builder_helpers.dart'
     show toIndexedBuilder;

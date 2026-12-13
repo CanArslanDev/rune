@@ -1,3 +1,4 @@
+// Uses deprecated members on purpose, see the rationale below.
 // ignore_for_file: deprecated_member_use
 //
 // Rationale: RadioListTileBuilder intentionally keeps Flutter's

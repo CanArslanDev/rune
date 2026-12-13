@@ -8,7 +8,7 @@ import 'package:rune_riverpod/src/rune_reactive_value.dart';
 /// (passed in via data) and rebuilds on state change.
 ///
 /// Supported named arguments:
-/// - `provider` ([ProviderListenable]<Object?>, required):
+/// - `provider` (`ProviderListenable<Object?>`, required):
 ///   the provider to watch. Typically a `Provider<T>`,
 ///   `StateProvider<T>`, or `NotifierProvider<N, T>` read from
 ///   `data:`.

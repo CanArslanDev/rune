@@ -58,13 +58,9 @@ _Pipeline _buildPipeline({
   String source = '',
 }) {
   final wr = WidgetRegistry();
-  for (final b in widgets) {
-    wr.registerBuilder(b);
-  }
+  widgets.forEach(wr.registerBuilder);
   final vr = ValueRegistry();
-  for (final b in values) {
-    vr.registerBuilder(b);
-  }
+  values.forEach(vr.registerBuilder);
   final ctx = testContext(
     widgets: wr,
     values: vr,
@@ -536,7 +532,7 @@ final class _RealTextBuilder implements RuneWidgetBuilder {
 }
 
 /// Stand-in for `ColumnBuilder` that resolves its `children` named arg
-/// as a List<Widget> and returns a Column. Used to prove line-3
+/// as a `List<Widget>` and returns a Column. Used to prove line-3
 /// location threading for a nested failing `Text()`.
 final class _RealColumnBuilder implements RuneWidgetBuilder {
   const _RealColumnBuilder();

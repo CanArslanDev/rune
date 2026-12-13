@@ -4,6 +4,16 @@ All notable changes to this package are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **`go_router` 15, 16 and 17 are accepted** (`>=14.0.0 <18.0.0`,
+  was `^14.0.0`). The bridge only builds `GoRoute` and `GoRouter`
+  and calls `go`, `push`, `pop` and friends, which did not change
+  across these majors. Pub picks the newest release your Flutter
+  supports, so the Flutter 3.24 floor keeps working.
+
 ## [0.2.0] - 2026-04-21
 
 ### Added

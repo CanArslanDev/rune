@@ -23,7 +23,7 @@ dependencies:
   rune: ^1.19.0
 
 dev_dependencies:
-  very_good_analysis: ^5.1.0
+  very_good_analysis: ">=5.1.0 <11.0.0"
 
 executables:
   rune_format: format

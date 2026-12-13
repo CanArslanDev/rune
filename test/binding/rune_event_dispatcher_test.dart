@@ -34,7 +34,7 @@ void main() {
       final d = RuneEventDispatcher();
       final logs = <String?>[];
       final previous = debugPrint;
-      debugPrint = (String? msg, {int? wrapWidth}) => logs.add(msg);
+      debugPrint = (msg, {wrapWidth}) => logs.add(msg);
       try {
         d.dispatch('nope');
       } finally {
@@ -57,7 +57,7 @@ void main() {
       final d = RuneEventDispatcher()..register('oops', () => 1);
       final logs = <String?>[];
       final previous = debugPrint;
-      debugPrint = (String? msg, {int? wrapWidth}) => logs.add(msg);
+      debugPrint = (msg, {wrapWidth}) => logs.add(msg);
       try {
         expect(
           () => d.dispatch('oops', ['unexpected', 'args']),
@@ -75,7 +75,7 @@ void main() {
         ..register('boom', () => throw StateError('intentional'));
       final logs = <String?>[];
       final previous = debugPrint;
-      debugPrint = (String? msg, {int? wrapWidth}) => logs.add(msg);
+      debugPrint = (msg, {wrapWidth}) => logs.add(msg);
       try {
         expect(() => d.dispatch('boom'), returnsNormally);
       } finally {
@@ -134,7 +134,7 @@ void main() {
         ..setCatchAllHandler((_, __) => throw StateError('boom-catch'));
       final logs = <String?>[];
       final previous = debugPrint;
-      debugPrint = (String? msg, {int? wrapWidth}) => logs.add(msg);
+      debugPrint = (msg, {wrapWidth}) => logs.add(msg);
       try {
         expect(() => d.dispatch('x'), returnsNormally);
       } finally {
@@ -148,7 +148,7 @@ void main() {
       final d = RuneEventDispatcher()..setCatchAllHandler((_, __) {});
       final logs = <String?>[];
       final previous = debugPrint;
-      debugPrint = (String? msg, {int? wrapWidth}) => logs.add(msg);
+      debugPrint = (msg, {wrapWidth}) => logs.add(msg);
       try {
         d.dispatch('unknown');
       } finally {

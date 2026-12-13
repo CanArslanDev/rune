@@ -15,6 +15,6 @@
 /// final config = RuneConfig.defaults()
 ///     .withBridges([const ResponsiveSizerBridge()]);
 /// ```
-library rune_responsive_sizer;
+library;
 
 export 'src/responsive_sizer_bridge.dart' show ResponsiveSizerBridge;

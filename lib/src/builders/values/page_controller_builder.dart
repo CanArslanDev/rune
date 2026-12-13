@@ -13,7 +13,7 @@ import 'package:rune/src/core/rune_context.dart';
 /// - `viewportFraction` (`double`): fraction of the viewport used per
 ///   page. Defaults to `1.0`; must be greater than `0.0`.
 ///
-/// ```
+/// ```dart
 /// StatefulBuilder(
 ///   initial: {'ctrl': PageController(initialPage: 1)},
 ///   dispose: (state) => state.ctrl.dispose(),

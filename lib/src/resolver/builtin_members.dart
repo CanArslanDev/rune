@@ -474,18 +474,23 @@ Never _throwUnknownMethod({
   // every existing tutorial and bridge example and (b) the pinned CI
   // Flutter 3.24.0 still treats them as non-deprecated.
   if (target is Color) {
-    // ignore: deprecated_member_use
     return switch (propertyName) {
+      // Deprecated from Flutter 3.27, kept on purpose (see above).
       // ignore: deprecated_member_use
       'alpha' => (true, target.alpha),
+      // Deprecated from Flutter 3.27, kept on purpose (see above).
       // ignore: deprecated_member_use
       'red' => (true, target.red),
+      // Deprecated from Flutter 3.27, kept on purpose (see above).
       // ignore: deprecated_member_use
       'green' => (true, target.green),
+      // Deprecated from Flutter 3.27, kept on purpose (see above).
       // ignore: deprecated_member_use
       'blue' => (true, target.blue),
+      // Deprecated from Flutter 3.27, kept on purpose (see above).
       // ignore: deprecated_member_use
       'opacity' => (true, target.opacity),
+      // Deprecated from Flutter 3.27, kept on purpose (see above).
       // ignore: deprecated_member_use
       'value' => (true, target.value),
       _ => (false, null),

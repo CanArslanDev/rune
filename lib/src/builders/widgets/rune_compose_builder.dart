@@ -20,7 +20,7 @@ import 'package:rune/src/core/rune_context.dart';
 /// a [RuneComponent]; it does NOT re-register (registration happened
 /// during argument resolution).
 ///
-/// ```
+/// ```dart
 /// RuneCompose(
 ///   components: [
 ///     RuneComponent(name: 'Greeting', params: ['who'],
