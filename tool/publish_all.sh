@@ -4,7 +4,7 @@
 # Publish order matters:
 #
 # 1. Main `rune` must land on pub.dev FIRST. Every sibling
-#    package declares `rune: ^1.X.Y` in its `dependencies:` and
+#    package declares `rune: ^X.Y.Z` in its `dependencies:` and
 #    pub.dev validates that constraint against the hosted
 #    registry at publish time. If a sibling publishes before the
 #    matching `rune` minor is live, the validator errors out.
@@ -23,7 +23,11 @@
 # bundle is absent before publishing `rune`.
 #
 # Rate-limit: pub.dev allows 12 publishes / 24h per account.
-# Six packages in one run stays comfortably below the cap.
+# A full run publishes eleven packages, one below the cap, so do not
+# re-run it on the same day.
+#
+# `dart` must come from a Flutter that satisfies the packages'
+# `environment.flutter` constraint (Flutter 3.47+ since rune 2.0).
 
 set -euo pipefail
 
@@ -46,7 +50,7 @@ echo "=== Cleaning any stale DevTools bundle ==="
 rm -rf "$BUNDLE_DIR"
 
 # 2. Main `rune` lands first so siblings can resolve their
-#    hosted `rune: ^1.X.Y` constraint against pub.dev.
+#    hosted `rune: ^X.Y.Z` constraint against pub.dev.
 publish "$REPO_ROOT" "rune (main)"
 
 # 3. Build the DevTools extension bundle, publish the sibling
@@ -65,6 +69,11 @@ publish "$REPO_ROOT/packages/rune_responsive_sizer" "rune_responsive_sizer"
 publish "$REPO_ROOT/packages/rune_cupertino" "rune_cupertino"
 publish "$REPO_ROOT/packages/rune_provider" "rune_provider"
 publish "$REPO_ROOT/packages/rune_router" "rune_router"
+publish "$REPO_ROOT/packages/rune_bloc" "rune_bloc"
+publish "$REPO_ROOT/packages/rune_http" "rune_http"
+publish "$REPO_ROOT/packages/rune_lint" "rune_lint"
+publish "$REPO_ROOT/packages/rune_riverpod" "rune_riverpod"
+publish "$REPO_ROOT/packages/rune_test" "rune_test"
 
 echo
 echo "All packages published."
