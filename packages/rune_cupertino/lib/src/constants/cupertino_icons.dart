@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:rune/rune.dart';
 
 /// Seeds [registry] with a curated subset (30 entries) of Flutter's

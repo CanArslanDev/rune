@@ -1,7 +1,5 @@
-import 'dart:async';
-
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A developer-only inspector that wraps an arbitrary child widget
 /// (typically a `RuneView`) and opens a bottom sheet on long-press
@@ -54,15 +52,13 @@ final class RuneDevOverlay extends StatelessWidget {
   void _openInspector(BuildContext context) {
     final source = sourceProvider?.call() ?? '<source unavailable>';
     final widgetCount = _countDescendants(context);
-    unawaited(
-      showModalBottomSheet<void>(
-        context: context,
-        showDragHandle: true,
-        isScrollControlled: true,
-        builder: (sheetCtx) => _InspectorSheet(
-          source: source,
-          widgetCount: widgetCount,
-        ),
+    showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (sheetCtx) => _InspectorSheet(
+        source: source,
+        widgetCount: widgetCount,
       ),
     );
   }

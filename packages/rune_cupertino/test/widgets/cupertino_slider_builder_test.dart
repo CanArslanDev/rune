@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_cupertino/src/widgets/cupertino_slider_builder.dart';

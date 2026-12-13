@@ -23,7 +23,7 @@ Add the extension as a **dev dependency** of your host app:
 
 ```yaml
 dev_dependencies:
-  rune_devtools_extension: ^0.1.0
+  rune_devtools_extension: ^0.3.0
 ```
 
 Then:

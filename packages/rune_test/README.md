@@ -6,7 +6,7 @@ Test-ergonomics helpers and a `rune_format` CLI for Rune source.
 
 ```yaml
 dev_dependencies:
-  rune_test: ^0.1.0
+  rune_test: ^0.2.0
 ```
 
 ## Test helpers

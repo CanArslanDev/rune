@@ -4,8 +4,8 @@
 // Rationale: reads SwitchListTile.activeColor to verify plumbing; the
 // builder intentionally keeps the pre-3.31 slot. See the builder's
 // own file header for the long-form discussion.
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/binding/rune_event_dispatcher.dart';
 import 'package:rune/src/builders/resolved_arguments.dart';
 import 'package:rune/src/builders/widgets/switch_list_tile_builder.dart';

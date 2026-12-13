@@ -1,8 +1,8 @@
 // v0.2.0 integration: ChangeNotifiers that do NOT implement
 // RuneReactiveNotifier reach source via MemberRegistry (v1.17+).
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_provider/rune_provider.dart';
 

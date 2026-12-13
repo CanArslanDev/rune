@@ -28,9 +28,8 @@ final class RuneState {
   /// hosting widget can schedule a rebuild.
   RuneState({
     required Map<String, Object?> entries,
-    required VoidCallback onMutation,
-  })  : _entries = Map<String, Object?>.of(entries),
-        _onMutation = onMutation;
+    required this._onMutation,
+  })  : _entries = Map<String, Object?>.of(entries);
 
   final Map<String, Object?> _entries;
   final VoidCallback _onMutation;

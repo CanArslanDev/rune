@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/binding/rune_event_dispatcher.dart';
 import 'package:rune/src/core/exceptions.dart';
 import 'package:rune/src/resolver/rune_closure.dart';
@@ -433,9 +433,12 @@ ValueChanged<DraggableDetails>? toDragEndCallback(
 /// [paramName] customizes the diagnostic text so `onSort` and
 /// `expansionCallback` produce distinct error messages when arity or
 /// runtime type is wrong.
-// Mirrors ExpansionPanelList.expansionCallback; older analyzers flag it.
-// ignore: avoid_positional_boolean_parameters
-void Function(int, bool)? toIntBoolCallback(
+///
+/// The return type is Flutter's [ExpansionPanelCallback], which has the
+/// same `void Function(int, bool)` shape as [DataColumnSortCallback]. An
+/// inline function type here trips `avoid_positional_boolean_parameters`
+/// on Flutter 3.47, while Flutter 3.50 calls an ignore for it unneeded.
+ExpansionPanelCallback? toIntBoolCallback(
   Object? source,
   String widgetName, {
   required String paramName,

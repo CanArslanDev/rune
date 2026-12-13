@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:rune/rune.dart';
 
 /// Builds [CupertinoTabBar], the iOS-style tab strip at the bottom of

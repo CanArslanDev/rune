@@ -23,7 +23,7 @@
 library;
 
 import 'package:analyzer/dart/ast/ast.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/core/exceptions.dart';
 import 'package:rune/src/core/rune_context.dart';
 import 'package:rune/src/core/rune_state.dart';
@@ -470,9 +470,8 @@ Never _throwUnknownMethod({
   // representation, `opacity` is the float alpha normalised to 0..1.
   // These getters are newly deprecated in Flutter 3.27+ in favour of
   // `.r / .g / .b / .a / .toARGB32()`; the int-returning names stay
-  // the canonical Rune-source surface because (a) they match nearly
-  // every existing tutorial and bridge example and (b) the pinned CI
-  // Flutter 3.24.0 still treats them as non-deprecated.
+  // the canonical Rune-source surface because they match nearly every
+  // existing tutorial and bridge example.
   if (target is Color) {
     return switch (propertyName) {
       // Deprecated from Flutter 3.27, kept on purpose (see above).

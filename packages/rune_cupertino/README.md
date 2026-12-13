@@ -31,7 +31,7 @@ Cupertino (iOS-style) bridge for the [`rune`](../..) package. Registers a curate
 
 ## Requirements
 
-- Flutter >= 3.22
+- Flutter >= 3.47
 - Dart >= 3.4
 - `rune` (sibling package in the same monorepo; current dep: `path: ../..`)
 
@@ -54,7 +54,7 @@ When this package is published independently, the entry becomes a normal `pub.de
 Construct a `RuneConfig`, apply the bridge via `withBridges`, and pass the config to `RuneView`:
 
 ```dart
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_cupertino/rune_cupertino.dart';
 

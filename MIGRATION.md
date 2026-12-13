@@ -4,6 +4,50 @@ This document walks you through upgrading between major Rune milestones. Format:
 
 If you find a breaking change that isn't listed, open an issue with the bug-report template and we'll document it here.
 
+## From 1.x to 2.0
+
+rune 2.0 builds its widgets from `package:material_ui` and `package:cupertino_ui`. From Flutter 3.47 on these replace `package:flutter/material.dart` and `package:flutter/cupertino.dart`, which are deprecated. Rune source strings do not change; the host app does.
+
+### Why the host app has to move too
+
+`material_ui` is a separate copy of the Material library, not a new name for it. Its `Theme`, `MaterialLocalizations` and `Material` are different types from the old ones. In an app that still uses `package:flutter/material.dart`:
+
+- widgets rune builds do not see the app's theme and fall back to the default one;
+- widgets that need Material localizations, such as `AppBar` with a drawer, throw.
+
+### Steps
+
+1. Use Flutter 3.47 or newer.
+2. Update `pubspec.yaml`:
+
+   ```yaml
+   dependencies:
+     material_ui: ^1.13.0
+     cupertino_ui: ^1.1.8   # only if you use Cupertino widgets or rune_cupertino
+     rune: ^2.0.0
+   ```
+
+   Sibling packages move with it: `rune_bloc` 0.2, `rune_cupertino` 0.2, `rune_devtools_extension` 0.3, `rune_http` 0.2, `rune_lint` 0.2, `rune_provider` 0.3, `rune_responsive_sizer` 0.1, `rune_riverpod` 0.2, `rune_router` 0.3, `rune_test` 0.2.
+3. Change the imports. Flutter ships a fix for it:
+
+   ```bash
+   dart fix --apply --code=migrate_design_widgets
+   ```
+
+   or replace `package:flutter/material.dart` with `package:material_ui/material_ui.dart` and `package:flutter/cupertino.dart` with `package:cupertino_ui/cupertino_ui.dart` by hand.
+4. If you use `GlobalMaterialLocalizations` or `GlobalCupertinoLocalizations`, take them from `material_ui` / `cupertino_ui`.
+5. If another dependency still builds widgets from `package:flutter/material.dart`, wrap its subtree (or the whole app, through `MaterialApp.builder`) in `MaterialUiCompatibilityBridge` from `material_ui`, which hands the new theme and localizations to the old widgets.
+
+`rune_router` users also move to `go_router` 18, the first release built on `material_ui`.
+
+### Staying on the old libraries
+
+Apps that cannot move yet keep `rune: ^1.21.0`. Flutter versions before 3.47 only resolve rune 1.x.
+
+### Behaviour changes
+
+- `CupertinoSwitch` (rune_cupertino) sets `activeTrackColor`, Flutter's new name for `activeColor`. Source may use either argument.
+
 ## From 0.x to 1.x
 
 ### Public API surface

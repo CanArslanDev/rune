@@ -34,7 +34,7 @@ Four property extensions for percent-of-screen sizing.
 
 ```yaml
 dependencies:
-  rune_responsive_sizer: ^0.0.1
+  rune_responsive_sizer: ^0.1.0
 ```
 
 **Apply**
@@ -69,7 +69,7 @@ Handlers throw `ArgumentError` on non-numeric targets and `StateError` when `ctx
 
 ```yaml
 dependencies:
-  rune_cupertino: ^0.1.1
+  rune_cupertino: ^0.2.0
 ```
 
 **Apply**
@@ -109,7 +109,7 @@ CupertinoApp(
 
 ```yaml
 dependencies:
-  rune_provider: ^0.2.0
+  rune_provider: ^0.3.0
 ```
 
 **Apply**
@@ -168,7 +168,7 @@ Selector(
 
 ```yaml
 dependencies:
-  rune_router: ^0.2.0
+  rune_router: ^0.3.0
 ```
 
 **Apply**
@@ -221,7 +221,7 @@ Fetches Rune source from an HTTP endpoint, caches it with a TTL, and renders thr
 
 ```yaml
 dependencies:
-  rune_http: ^0.1.0
+  rune_http: ^0.2.0
 ```
 
 **Use from Dart**
@@ -255,7 +255,7 @@ BLoC-pattern state. Registers `BlocProvider`, `BlocBuilder`, and `BlocListener` 
 
 ```yaml
 dependencies:
-  rune_bloc: ^0.1.0
+  rune_bloc: ^0.2.0
 ```
 
 **Apply**
@@ -298,7 +298,7 @@ Riverpod 2.x integration. Registers `ProviderScope` + `RiverpodConsumer`.
 
 ```yaml
 dependencies:
-  rune_riverpod: ^0.1.0
+  rune_riverpod: ^0.2.0
 ```
 
 **Apply**
@@ -350,7 +350,7 @@ Flutter DevTools extension that surfaces a **rune** tab showing every live `Rune
 
 ```yaml
 dev_dependencies:
-  rune_devtools_extension: ^0.1.0
+  rune_devtools_extension: ^0.3.0
 ```
 
 **Setup**

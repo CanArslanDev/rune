@@ -6,7 +6,7 @@ Validation helpers for Rune source strings. Catches unregistered widgets, missin
 
 ```yaml
 dev_dependencies:
-  rune_lint: ^0.1.0
+  rune_lint: ^0.2.0
 ```
 
 ## Use inside a test

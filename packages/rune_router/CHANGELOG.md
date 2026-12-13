@@ -4,15 +4,18 @@ All notable changes to this package are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.3.0] - Unreleased
 
-### Changed
+### Changed (breaking)
 
-- **`go_router` 15, 16 and 17 are accepted** (`>=14.0.0 <18.0.0`,
-  was `^14.0.0`). The bridge only builds `GoRoute` and `GoRouter`
-  and calls `go`, `push`, `pop` and friends, which did not change
-  across these majors. Pub picks the newest release your Flutter
-  supports, so the Flutter 3.24 floor keeps working.
+- **Requires Flutter 3.47 and Dart 3.13.** Builds on `package:material_ui`
+  and `package:cupertino_ui`, which replace `package:flutter/material.dart`
+  and `package:flutter/cupertino.dart` from Flutter 3.47 on. The new
+  libraries are separate copies with their own `Theme` and localizations,
+  so the host app has to use them too. Apps on the old libraries stay on
+  rune 1.x. See `MIGRATION.md` in the rune repository.
+- Requires `rune: ^2.0.0` and `go_router: ^18.0.0`, the first go_router
+  built on `material_ui`; go_router 17 and older still use the old library.
 
 ## [0.2.0] - 2026-04-21
 

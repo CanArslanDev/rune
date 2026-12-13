@@ -10,7 +10,8 @@ Add `rune` to `pubspec.yaml`:
 dependencies:
   flutter:
     sdk: flutter
-  rune: ^1.18.0
+  material_ui: ^1.13.0
+  rune: ^2.0.0
 ```
 
 Then:
@@ -19,14 +20,14 @@ Then:
 flutter pub get
 ```
 
-That is the entire install. `rune` ships with a single runtime dependency beyond Flutter: `package:analyzer`. No native plugins, no platform channels, no codegen step.
+That is the entire install. Besides Flutter, `rune` depends on `package:analyzer` and on `package:material_ui` / `package:cupertino_ui`, the Material and Cupertino libraries that replace the ones built into Flutter from 3.47 on. Your app imports `package:material_ui/material_ui.dart` too, so both share one theme. No native plugins, no platform channels, no codegen step.
 
 ## 2. Your first `RuneView`
 
 Open `lib/main.dart`. Paste:
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 
 void main() => runApp(const MyApp());

@@ -1,5 +1,5 @@
 import 'package:analyzer/dart/ast/ast.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rune/src/builders/resolved_arguments.dart';
 import 'package:rune/src/builders/values/cupertino_page_route_builder.dart';

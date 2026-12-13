@@ -57,7 +57,7 @@ Each tab's `RuneView` receives only the data slice it needs. Cart mutations do n
 
 ## Requirements
 
-- Flutter >= 3.22
+- Flutter >= 3.47
 - Dart >= 3.4
 
 ## Run

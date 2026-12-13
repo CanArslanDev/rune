@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/builders/widgets/icon_builder.dart' show IconBuilder;
 import 'package:rune/src/registry/constant_registry.dart';
 

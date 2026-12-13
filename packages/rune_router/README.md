@@ -34,7 +34,7 @@ The plain `const RouterBridge()` form keeps the v0.1.0 behavior: only widget + v
 
 ## Requirements
 
-- Flutter >= 3.22
+- Flutter >= 3.47
 - Dart >= 3.4
 - `rune` ^1.19.0
 - `go_router` ^14.0.0
@@ -43,14 +43,14 @@ The plain `const RouterBridge()` form keeps the v0.1.0 behavior: only widget + v
 
 ```yaml
 dependencies:
-  rune: ^1.19.0
-  rune_router: ^0.2.0
+  rune: ^2.0.0
+  rune_router: ^0.3.0
 ```
 
 ## Usage
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_router/rune_router.dart';
 

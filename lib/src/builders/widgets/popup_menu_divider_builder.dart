@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/builders/builder.dart';
 import 'package:rune/src/builders/resolved_arguments.dart';
 import 'package:rune/src/core/rune_context.dart';
@@ -8,10 +8,8 @@ import 'package:rune/src/core/rune_context.dart';
 ///
 /// Supported named arguments:
 /// - `height` ([num]? coerced to double). Defaults to 16 logical pixels
-///   (Flutter's own default). Other `Divider`-style slots
-///   (`thickness`, `indent`, `endIndent`, `color`) were added to
-///   Flutter's `PopupMenuDivider` in a later release and are therefore
-///   deferred; the CI-pinned Flutter (3.24) does not accept them.
+///   (Flutter's own default). The other `Divider`-style slots
+///   (`thickness`, `indent`, `endIndent`, `color`) are not wired yet.
 final class PopupMenuDividerBuilder implements RuneWidgetBuilder {
   /// Const constructor. The builder is stateless.
   const PopupMenuDividerBuilder();

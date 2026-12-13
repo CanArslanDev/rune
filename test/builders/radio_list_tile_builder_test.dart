@@ -6,8 +6,8 @@
 // RadioGroup ancestor. Tests read the deprecated slots to verify
 // plumbing. See RadioBuilder's class dartdoc for the long-form
 // discussion.
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/binding/rune_event_dispatcher.dart';
 import 'package:rune/src/builders/resolved_arguments.dart';
 import 'package:rune/src/builders/widgets/radio_list_tile_builder.dart';

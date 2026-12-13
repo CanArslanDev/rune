@@ -1,6 +1,6 @@
 name: rune_provider
 description: Provider (provider package) bridge for the rune package; registers ChangeNotifierProvider, Consumer, and Selector widgets on a RuneConfig for reactive state in source strings.
-version: 0.2.0
+version: 0.3.0
 repository: https://github.com/CanArslanDev/rune/tree/main/packages/rune_provider
 homepage: https://github.com/CanArslanDev/rune
 issue_tracker: https://github.com/CanArslanDev/rune/issues
@@ -12,19 +12,20 @@ topics:
   - reactive
 
 environment:
-  sdk: ^3.4.0
-  flutter: ">=3.22.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
   provider: ^6.1.2
-  rune: ^1.19.0
+  rune: ^2.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  very_good_analysis: ">=5.1.0 <11.0.0"
+  material_ui: ^1.13.0
+  very_good_analysis: ^10.3.0
 
 dependency_overrides:
   rune:

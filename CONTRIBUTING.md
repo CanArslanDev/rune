@@ -20,7 +20,7 @@ Play review policies for dynamic UI.
 - Install: `flutter pub get`
 - Test: `flutter test`
 - Analyze: `flutter analyze`
-- Toolchain: Dart `^3.4.0`, Flutter `>=3.22.0`
+- Toolchain: Dart `^3.13.0`, Flutter `>=3.47.0`
 - If you touch shared code, also run `flutter test` and `flutter analyze`
   inside `packages/rune_responsive_sizer/`.
 

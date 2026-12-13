@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_http/src/rune_source_cache.dart';
 import 'package:rune_http/src/rune_source_fetcher.dart';

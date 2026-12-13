@@ -26,8 +26,8 @@ final class SizeTransitionBuilder implements RuneWidgetBuilder {
         source: 'SizeTransition',
       ),
       axis: args.getOr<Axis>('axis', Axis.vertical),
-      // `alignment` replaces this from Flutter 3.41; the supported floor
-      // (Flutter 3.24) does not have it yet.
+      // `alignment` replaces this with a two-axis value; rune keeps the
+      // one-number `axisAlignment` argument it documents.
       // ignore: deprecated_member_use
       axisAlignment: args.get<num>('axisAlignment')?.toDouble() ?? 0.0,
       child: args.get<Widget>('child'),
