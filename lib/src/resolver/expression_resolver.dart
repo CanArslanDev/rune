@@ -330,7 +330,8 @@ final class ExpressionResolver {
   }
 
   /// Evaluates a [BinaryExpression] — equality (`==`, `!=`), comparison
-  /// (`<`, `<=`, `>`, `>=`), short-circuit logical (`&&`, `||`), and
+  /// (less than, greater than, and both with equality), short-circuit
+  /// logical (`&&`, `||`), and
   /// arithmetic (`+`, `-`, `*`, `/`, `%`).
   ///
   /// `&&` / `||` short-circuit per Dart semantics: the RHS is not
