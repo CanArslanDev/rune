@@ -18,7 +18,7 @@ All three widgets are fixed to a single `ChangeNotifier` type under the hood. Si
 
 ## Requirements
 
-- Flutter >= 3.22
+- Flutter >= 3.47
 - Dart >= 3.4
 - `rune` ^1.19.0
 - `provider` ^6.1.2
@@ -27,8 +27,8 @@ All three widgets are fixed to a single `ChangeNotifier` type under the hood. Si
 
 ```yaml
 dependencies:
-  rune: ^1.19.0
-  rune_provider: ^0.2.0
+  rune: ^2.0.0
+  rune_provider: ^0.3.0
 ```
 
 ## Exposing notifier state to source
@@ -43,7 +43,7 @@ Pick whichever fits your notifier's shape. If you do nothing, the closure argume
 ## Usage (MemberRegistry pattern)
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_provider/rune_provider.dart';
 

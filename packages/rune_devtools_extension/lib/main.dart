@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:devtools_extensions/devtools_extensions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Entry point of the Flutter web app that renders inside the
 /// DevTools "rune" tab.
@@ -124,7 +124,7 @@ class _RuneInspectorAppState extends State<_RuneInspectorApp> {
     return ListView.separated(
       padding: const EdgeInsets.all(16),
       itemCount: _views.length,
-      separatorBuilder: (_, __) => const SizedBox(height: 12),
+      separatorBuilder: (_, _) => const SizedBox(height: 12),
       itemBuilder: (_, i) => _ViewCard(
         view: _views[i],
         onApplyEdit: _applyEdit,
@@ -429,7 +429,7 @@ class _Section extends StatelessWidget {
                     ),
               ),
             ),
-            if (trailing != null) trailing!,
+            ?trailing,
           ],
         ),
         const SizedBox(height: 4),

@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_router/src/values/go_router_builder.dart';
 
@@ -33,7 +33,7 @@ void main() {
     test('filters non-GoRoute entries from routes list', () {
       final oneRoute = GoRoute(
         path: '/',
-        builder: (_, __) => const SizedBox.shrink(),
+        builder: (_, _) => const SizedBox.shrink(),
       );
       final router = b.build(
         ResolvedArguments(

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/builders/builder.dart';
 import 'package:rune/src/builders/closure_builder_helpers.dart';
 import 'package:rune/src/builders/resolved_arguments.dart';
@@ -35,8 +35,8 @@ final class ReorderableListViewBuilder implements RuneWidgetBuilder {
       'ReorderableListView',
     );
     return ReorderableListView(
-      // `onReorderItem` replaces this from Flutter 3.41; the supported
-      // floor (Flutter 3.24) does not have it yet.
+      // `onReorderItem` replaces this but passes an adjusted newIndex;
+      // rune's `onReorder` keeps the classic indices its closures expect.
       // ignore: deprecated_member_use
       onReorder: onReorder,
       padding: args.get<EdgeInsets>('padding'),

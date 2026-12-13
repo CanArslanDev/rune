@@ -2,8 +2,8 @@
 
 > Turn Dart widget-construction source strings into live Flutter widgets at runtime.
 
-[![Flutter](https://img.shields.io/badge/flutter-%E2%89%A5%203.22-blue)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/dart-%E2%89%A5%203.4-blue)](https://dart.dev)
+[![Flutter](https://img.shields.io/badge/flutter-%E2%89%A5%203.47-blue)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/dart-%E2%89%A5%203.13-blue)](https://dart.dev)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 
@@ -37,8 +37,11 @@ Deliver UI from a server, a CMS, or a designer tool without shipping a new app b
 
 ```yaml
 dependencies:
-  rune: ^1.21.0
+  material_ui: ^1.13.0
+  rune: ^2.0.0
 ```
+
+rune 2.x builds its widgets from `package:material_ui` and `package:cupertino_ui`, the packages that replace `package:flutter/material.dart` and `package:flutter/cupertino.dart` from Flutter 3.47 on. Your app has to use them too: widgets from the old libraries do not share a theme with the new ones. Apps that stay on the old libraries use rune 1.x; see [`MIGRATION.md`](MIGRATION.md).
 
 The package is pre-publication; use a `git:` or `path:` dependency until a tagged `pub.dev` release lands. `dart pub publish --dry-run` currently reports 0 errors / 0 warnings.
 
@@ -58,7 +61,7 @@ This README is the 5-minute tour. For deeper material, see [`guides/`](guides/):
 ## Quickstart
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 
 void main() {

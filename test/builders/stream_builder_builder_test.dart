@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:analyzer/dart/ast/ast.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/builders/resolved_arguments.dart';
 import 'package:rune/src/builders/widgets/stream_builder_builder.dart';
 import 'package:rune/src/builders/widgets/text_builder.dart';

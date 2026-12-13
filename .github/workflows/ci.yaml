@@ -13,19 +13,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - flutter-version: "3.24.0"
+          # The floor is the oldest Flutter material_ui and cupertino_ui
+          # support; it must match `environment.flutter` in the pubspecs.
+          - flutter-version: "3.47.0"
             flutter-channel: stable
             label: floor
-            analyze-flags: ""
-          # Flutter 3.47 deprecated package:flutter/material.dart and
-          # cupertino.dart in favour of material_ui / cupertino_ui, which
-          # need Flutter 3.47+. Moving would drop the 3.24 floor, so on the
-          # latest stable infos (deprecations) are reported but not fatal;
-          # warnings and errors still fail. The floor column stays strict.
           - flutter-version: ""
             flutter-channel: stable
             label: stable
-            analyze-flags: "--no-fatal-infos"
     name: test (${{ matrix.label }})
     steps:
       - name: Checkout
@@ -45,7 +40,7 @@ jobs:
         run: flutter pub get
 
       - name: Analyze root package
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test root package (with coverage)
         run: flutter test --coverage
@@ -66,7 +61,7 @@ jobs:
 
       - name: Analyze rune_responsive_sizer
         working-directory: packages/rune_responsive_sizer
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_responsive_sizer
         working-directory: packages/rune_responsive_sizer
@@ -78,7 +73,7 @@ jobs:
 
       - name: Analyze rune_cupertino
         working-directory: packages/rune_cupertino
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_cupertino
         working-directory: packages/rune_cupertino
@@ -90,7 +85,7 @@ jobs:
 
       - name: Analyze rune_provider
         working-directory: packages/rune_provider
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_provider
         working-directory: packages/rune_provider
@@ -102,7 +97,7 @@ jobs:
 
       - name: Analyze rune_router
         working-directory: packages/rune_router
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_router
         working-directory: packages/rune_router
@@ -114,7 +109,7 @@ jobs:
 
       - name: Analyze rune_http
         working-directory: packages/rune_http
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_http
         working-directory: packages/rune_http
@@ -126,7 +121,7 @@ jobs:
 
       - name: Analyze rune_bloc
         working-directory: packages/rune_bloc
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_bloc
         working-directory: packages/rune_bloc
@@ -138,7 +133,7 @@ jobs:
 
       - name: Analyze rune_riverpod
         working-directory: packages/rune_riverpod
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_riverpod
         working-directory: packages/rune_riverpod
@@ -150,7 +145,7 @@ jobs:
 
       - name: Analyze rune_lint
         working-directory: packages/rune_lint
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_lint
         working-directory: packages/rune_lint
@@ -162,29 +157,20 @@ jobs:
 
       - name: Analyze rune_test
         working-directory: packages/rune_test
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_test
         working-directory: packages/rune_test
         run: flutter test
 
-      # rune_devtools_extension depends on devtools_extensions ^0.3.0,
-      # which requires Dart >= 3.6 (Flutter 3.27+). The pinned-floor
-      # column still runs on Flutter 3.24.0 (Dart 3.5) for main-package
-      # backwards-compat, so we limit the extension-package steps to
-      # the stable column. The main `rune` package stays covered on
-      # both columns; only this dev-tooling sibling is stable-only.
       - name: Install rune_devtools_extension dependencies
-        if: matrix.label == 'stable'
         working-directory: packages/rune_devtools_extension
         run: flutter pub get
 
       - name: Analyze rune_devtools_extension
-        if: matrix.label == 'stable'
         working-directory: packages/rune_devtools_extension
-        run: flutter analyze ${{ matrix.analyze-flags }}
+        run: flutter analyze
 
       - name: Test rune_devtools_extension
-        if: matrix.label == 'stable'
         working-directory: packages/rune_devtools_extension
         run: flutter test

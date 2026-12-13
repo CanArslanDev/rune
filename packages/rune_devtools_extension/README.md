@@ -16,8 +16,8 @@ The extension is **read-only** in v0.1.0. You can:
 
 ## Requirements
 
-- `rune: ^1.18.0` (must be listed as a direct dependency in the host app; the service extension ships with the main package).
-- Flutter SDK with DevTools support (Flutter 3.16 and newer).
+- `rune: ^2.0.0` (must be listed as a direct dependency in the host app; the service extension ships with the main package).
+- Flutter 3.47 or newer.
 - The host app must be run in **debug** or **profile** mode. Release builds strip `dart:developer.registerExtension`.
 
 ## Install
@@ -26,7 +26,7 @@ Add the extension as a dev dependency of the host app:
 
 ```yaml
 dev_dependencies:
-  rune_devtools_extension: ^0.1.0
+  rune_devtools_extension: ^0.3.0
 ```
 
 Flutter DevTools auto-discovers the extension on the next `flutter pub get` + `flutter run`. No registration code is needed in the host.

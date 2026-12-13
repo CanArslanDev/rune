@@ -1,6 +1,6 @@
 name: rune_cupertino
 description: Cupertino (iOS-style) bridge for the rune package; registers CupertinoButton, CupertinoPageScaffold, and other Cupertino widgets plus CupertinoThemeData and CupertinoIcons on a RuneConfig.
-version: 0.1.1
+version: 0.2.0
 repository: https://github.com/CanArslanDev/rune/tree/main/packages/rune_cupertino
 homepage: https://github.com/CanArslanDev/rune
 issue_tracker: https://github.com/CanArslanDev/rune/issues
@@ -12,18 +12,19 @@ topics:
   - widgets
 
 environment:
-  sdk: ^3.4.0
-  flutter: ">=3.22.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
+  cupertino_ui: ^1.1.8
   flutter:
     sdk: flutter
-  rune: ^1.19.0
+  rune: ^2.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  very_good_analysis: ">=5.1.0 <11.0.0"
+  very_good_analysis: ^10.3.0
 
 # Local monorepo development uses the path-dep; pub.dev ignores
 # `dependency_overrides` during publish, so the hosted version

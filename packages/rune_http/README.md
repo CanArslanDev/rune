@@ -13,14 +13,14 @@ HTTP source-fetching bridge for the [`rune`](../..) package. `RuneHttpView` fetc
 
 ```yaml
 dependencies:
-  rune: ^1.18.0
-  rune_http: ^0.1.0
+  rune: ^2.0.0
+  rune_http: ^0.2.0
 ```
 
 ## Usage
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_http/rune_http.dart';
 

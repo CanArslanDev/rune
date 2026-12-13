@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:rune/rune.dart';
 
 /// Builds [CupertinoApp], the top-level iOS-style app surface.

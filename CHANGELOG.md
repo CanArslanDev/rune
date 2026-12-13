@@ -4,6 +4,25 @@ All notable changes to this project are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - Unreleased - Material UI
+
+### Changed (breaking)
+
+- **Requires Flutter 3.47 and Dart 3.13.** Builds on `package:material_ui`
+  and `package:cupertino_ui`, which replace `package:flutter/material.dart`
+  and `package:flutter/cupertino.dart` from Flutter 3.47 on. The new
+  libraries are separate copies with their own `Theme` and localizations,
+  so the host app has to use them too. Apps on the old libraries stay on
+  rune 1.x. See `MIGRATION.md` in the rune repository.
+- Every Material widget rune builds now comes from `material_ui`, every
+  Cupertino widget from `cupertino_ui`. Rune source strings do not change.
+
+### Changed
+
+- `ReorderableListView.onReorder` and `SizeTransition.axisAlignment` keep
+  their rune arguments and meaning; the replacements Flutter deprecated them
+  for (`onReorderItem`, `alignment`) take different values.
+
 ## [1.21.0] - 2026-04-23 - borders, gradients, time breadth
 
 ### Added

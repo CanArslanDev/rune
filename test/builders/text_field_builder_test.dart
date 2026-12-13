@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/binding/rune_event_dispatcher.dart';
 import 'package:rune/src/builders/resolved_arguments.dart';
 import 'package:rune/src/builders/widgets/text_field_builder.dart';
@@ -84,7 +84,7 @@ void main() {
       (tester) async {
         final events = RuneEventDispatcher();
         var observed = false;
-        events.setCatchAllHandler((_, __) => observed = true);
+        events.setCatchAllHandler((_, _) => observed = true);
         final ctx = testContext(events: events);
         final built = b.build(
           const ResolvedArguments(named: {'value': ''}),

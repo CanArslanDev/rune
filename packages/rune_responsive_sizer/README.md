@@ -13,7 +13,7 @@ No new widget builders. No new value builders. No new constants. Just four entri
 
 ## Requirements
 
-- Flutter >= 3.22
+- Flutter >= 3.47
 - Dart >= 3.4
 - `rune` (sibling package in the same monorepo; current dep: `path: ../..`)
 
@@ -36,7 +36,7 @@ When this package is published independently, the entry becomes a normal `pub.de
 Construct a `RuneConfig`, apply the bridge via `withBridges`, pass to `RuneView`:
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/rune.dart';
 import 'package:rune_responsive_sizer/rune_responsive_sizer.dart';
 

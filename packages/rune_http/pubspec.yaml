@@ -1,6 +1,6 @@
 name: rune_http
 description: HTTP source-fetching bridge for the rune package. RuneHttpView fetches Rune source strings from a URL, caches them in memory, and renders through RuneView with offline-first fallbacks.
-version: 0.1.0
+version: 0.2.0
 repository: https://github.com/CanArslanDev/rune/tree/main/packages/rune_http
 homepage: https://github.com/CanArslanDev/rune
 issue_tracker: https://github.com/CanArslanDev/rune/issues
@@ -12,19 +12,20 @@ topics:
   - cache
 
 environment:
-  sdk: ^3.4.0
-  flutter: ">=3.22.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
   http: ^1.2.0
-  rune: ^1.19.0
+  material_ui: ^1.13.0
+  rune: ^2.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  very_good_analysis: ">=5.1.0 <11.0.0"
+  very_good_analysis: ^10.3.0
 
 dependency_overrides:
   rune:

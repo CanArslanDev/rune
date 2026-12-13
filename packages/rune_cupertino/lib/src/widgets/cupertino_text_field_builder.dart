@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:rune/rune.dart';
 
 /// Builds [CupertinoTextField] with two-way value binding that mirrors

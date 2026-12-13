@@ -6,8 +6,8 @@ BLoC bridge for the [`rune`](../..) package. Registers `BlocProvider`, `BlocBuil
 
 ```yaml
 dependencies:
-  rune: ^1.18.0
-  rune_bloc: ^0.1.0
+  rune: ^2.0.0
+  rune_bloc: ^0.2.0
 ```
 
 ## Apply the bridge

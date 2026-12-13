@@ -6,8 +6,8 @@
 
 ```yaml
 dependencies:
-  rune: ^1.19.0
-  rune_riverpod: ^0.1.0
+  rune: ^2.0.0
+  rune_riverpod: ^0.2.0
 ```
 
 ## Apply

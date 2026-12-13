@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/registry/constant_registry.dart';
 
 /// Seeds [registry] with the Phase-2a default constants:

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rune/src/binding/rune_event_dispatcher.dart';
 import 'package:rune/src/core/exceptions.dart';
 import 'package:rune/src/resolver/rune_closure.dart';
@@ -433,8 +433,6 @@ ValueChanged<DraggableDetails>? toDragEndCallback(
 /// [paramName] customizes the diagnostic text so `onSort` and
 /// `expansionCallback` produce distinct error messages when arity or
 /// runtime type is wrong.
-// Mirrors ExpansionPanelList.expansionCallback; older analyzers flag it.
-// ignore: avoid_positional_boolean_parameters
 void Function(int, bool)? toIntBoolCallback(
   Object? source,
   String widgetName, {

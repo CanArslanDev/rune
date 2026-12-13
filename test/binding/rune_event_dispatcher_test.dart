@@ -122,7 +122,7 @@ void main() {
       final d = RuneEventDispatcher();
       var count = 0;
       d
-        ..setCatchAllHandler((_, __) => count++)
+        ..setCatchAllHandler((_, _) => count++)
         ..dispatch('a')
         ..setCatchAllHandler(null)
         ..dispatch('b');
@@ -131,7 +131,7 @@ void main() {
 
     test('catch-all error is caught and logged, not rethrown', () {
       final d = RuneEventDispatcher()
-        ..setCatchAllHandler((_, __) => throw StateError('boom-catch'));
+        ..setCatchAllHandler((_, _) => throw StateError('boom-catch'));
       final logs = <String?>[];
       final previous = debugPrint;
       debugPrint = (msg, {wrapWidth}) => logs.add(msg);
@@ -145,7 +145,7 @@ void main() {
 
     test('dispatching unknown event with catch-all set does NOT emit the '
         'no-handler warning', () {
-      final d = RuneEventDispatcher()..setCatchAllHandler((_, __) {});
+      final d = RuneEventDispatcher()..setCatchAllHandler((_, _) {});
       final logs = <String?>[];
       final previous = debugPrint;
       debugPrint = (msg, {wrapWidth}) => logs.add(msg);

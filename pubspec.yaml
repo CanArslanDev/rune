@@ -1,6 +1,6 @@
 name: rune
 description: Converts Dart widget code strings into real Flutter widgets at runtime via AST interpretation.
-version: 1.21.0
+version: 2.0.0
 repository: https://github.com/CanArslanDev/rune
 homepage: https://github.com/CanArslanDev/rune
 issue_tracker: https://github.com/CanArslanDev/rune/issues
@@ -12,15 +12,17 @@ topics:
   - analyzer
 
 environment:
-  sdk: ^3.4.0
-  flutter: ">=3.22.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   analyzer: ^6.4.1
+  cupertino_ui: ^1.1.8
   flutter:
     sdk: flutter
+  material_ui: ^1.13.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  very_good_analysis: ">=5.1.0 <11.0.0"
+  very_good_analysis: ^10.3.0

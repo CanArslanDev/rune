@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart'
-    show Alignment, AnimatedCrossFade, CrossFadeState, Curves, Text;
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart'
+    show Alignment, AnimatedCrossFade, CrossFadeState, Curves, Text;
 import 'package:rune/src/builders/resolved_arguments.dart';
 import 'package:rune/src/builders/widgets/animated_cross_fade_builder.dart';
 import 'package:rune/src/core/exceptions.dart';

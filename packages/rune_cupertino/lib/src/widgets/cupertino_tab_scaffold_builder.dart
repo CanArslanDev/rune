@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:rune/rune.dart';
 // The closure helpers are internal to rune; sibling packages share them.
 // ignore: implementation_imports
